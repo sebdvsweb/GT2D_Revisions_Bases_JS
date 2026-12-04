@@ -177,12 +177,12 @@ On utilise :
 ### Exemple
 
 ```javascript
-let age = 17;
+let note = 17;
 
-if (age >= 18) {
-    console.log("Vous êtes majeur !");
+if (note >= 14) {
+    console.log("Très bien");
 } else {
-    console.log("Vous êtes mineur !");
+    console.log("À revoir");
 }
 ```
 
@@ -209,8 +209,6 @@ if (age >= 18 && estInscrit === true) {
 | `<` | Inférieur à |
 | `>=` | Supérieur ou égal |
 | `<=` | Inférieur ou égal |
-| `&&` | ET |
-| `||` | OU |
 
 ## À vous de jouer
 
